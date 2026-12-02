@@ -1,0 +1,12 @@
+set,0.4,0.5,0.6,0.7
+"5 models, >=3/5",10,5,5,3
+"6 models, >=3/6",11,6,6,4
+"6 models, >=4/6",4,3,3,2
+core: all 5,2,2,2,1
+core: all 6,2,2,2,1
+stable in Boruta,4,4,4,4
+stable in ElasticNet,27,22,19,13
+stable in GradBoost,10,7,5,3
+stable in LASSO,5,4,4,3
+stable in RF,25,17,15,11
+stable in SVM-RFE,20,13,10,6

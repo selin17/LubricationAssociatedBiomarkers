@@ -1,0 +1,7 @@
+,mean_AUC,sd_AUC,mean_n_selected
+LASSO,0.957,0.091,10.02
+ElasticNet,0.989,0.063,30.0
+SVM-RFE,0.974,0.089,30.0
+RF,0.986,0.043,30.0
+GradBoost,0.994,0.04,30.0
+Boruta,0.996,0.02,7.9

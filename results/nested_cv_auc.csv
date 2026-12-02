@@ -1,0 +1,5 @@
+analysis,repeat,pooled_AUC
+leaky,0,1.0
+leaky,1,1.0
+nested,0,0.8999999999999999
+nested,1,0.8555555555555555
